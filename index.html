@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>두쫀쿠 | Dubai Chewy Cookie</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ---------------- 기본 설정 ---------------- */
+
+body{
+font-family:'Noto Sans KR',sans-serif;
+margin:0;
+background:#fff8f4;
+color:#333;
+line-height:1.7;
+
+/* 단어 중간 줄바꿈 방지 */
+word-break:keep-all;
+overflow-wrap:break-word;
+}
+
+section{
+padding:80px 10%;
+}
+
+h1,h2,h3{
+margin-bottom:20px;
+}
+
+p{
+max-width:700px;
+}
+
+/* ---------------- 네비게이션 ---------------- */
+
+nav{
+position:fixed;
+width:100%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:10;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+margin:0;
+padding:15px;
+gap:40px;
+}
+
+nav a{
+text-decoration:none;
+color:#444;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#c97b63;
+}
+
+/* ---------------- Hero ---------------- */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+background:linear-gradient(135deg,#ffe6d9,#fff5f0);
+}
+
+.hero h1{
+font-size:60px;
+color:#6b3e2e;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:#c97b63;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+.hero button:hover{
+transform:scale(1.05);
+background:#b9674e;
+}
+
+/* ---------------- 카드 UI ---------------- */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:.3s;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* ---------------- 레시피 단계 ---------------- */
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.step{
+background:white;
+padding:25px;
+border-radius:16px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:.3s;
+}
+
+.step:hover{
+transform:scale(1.05);
+}
+
+/* ---------------- 갤러리 ---------------- */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:16px;
+transition:.4s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+/* ---------------- 리뷰 ---------------- */
+
+.review{
+background:white;
+padding:25px;
+border-radius:16px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.stars{
+color:#ffc107;
+font-size:18px;
+margin-bottom:10px;
+}
+
+/* ---------------- 푸터 ---------------- */
+
+footer{
+background:#6b3e2e;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+/* ---------------- 애니메이션 ---------------- */
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- 네비게이션 -->
+
+<nav>
+<ul>
+<li><a href="#about">소개</a></li>
+<li><a href="#ingredients">재료</a></li>
+<li><a href="#recipe">레시피</a></li>
+<li><a href="#gallery">갤러리</a></li>
+<li><a href="#reviews">리뷰</a></li>
+</ul>
+</nav>
+
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1>두쫀쿠</h1>
+
+<p>두바이 스타일 쫀득 쿠키 디저트</p>
+
+<button onclick="scrollToSection()">두쫀쿠 알아보기</button>
+
+</section>
+
+
+<!-- 소개 -->
+
+<section id="about" class="fade">
+
+<h2>두쫀쿠란?</h2>
+
+<p>
+두쫀쿠는 "두바이 쫀득 쿠키"의 줄임말로, 동글동글한 모양과 쫀득한 식감이 특징인 디저트이다. 겉에는 코코아 파우더가 묻어 있고, 안에는 피스타치오 크림과 카다이프가 들어가 고소하면서도 쫀득한 맛을 낸다.
+</p>
+
+<p>
+SNS와 디저트 카페를 중심으로 빠르게 퍼지면서 최근 한국에서도 큰 인기를 얻고 있다. 특히 두바이 초콜릿 열풍과 함께 중동 스타일 디저트가 유행하면서 더욱 주목받고 있다.
+</p>
+
+</section>
+
+
+<!-- 재료 -->
+
+<section id="ingredients" class="fade">
+
+<h2>주요 재료</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>피스타치오 크림</h3>
+<p>고소하고 부드러운 풍미를 만들어주는 핵심 재료이다.</p>
+</div>
+
+<div class="card">
+<h3>카다이프</h3>
+<p>바삭한 식감을 더해주는 중동식 면 형태의 재료이다.</p>
+</div>
+
+<div class="card">
+<h3>초콜릿</h3>
+<p>쿠키의 깊은 달콤함을 만들어준다.</p>
+</div>
+
+<div class="card">
+<h3>마시멜로</h3>
+<p>쫀득한 식감을 강화하는 역할을 한다.</p>
+</div>
+
+<div class="card">
+<h3>쿠키 반죽</h3>
+<p>겉부분을 감싸는 부드러운 쿠키 베이스이다.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 레시피 -->
+
+<section id="recipe" class="fade">
+
+<h2>두쫀쿠 만드는 방법</h2>
+
+<div class="steps">
+
+<div class="step">
+<h3>1</h3>
+<p>쿠키 반죽을 준비한다.</p>
+</div>
+
+<div class="step">
+<h3>2</h3>
+<p>피스타치오 크림과 카다이프를 섞어 속재료를 만든다.</p>
+</div>
+
+<div class="step">
+<h3>3</h3>
+<p>반죽 안에 속재료와 마시멜로를 넣어 동그랗게 만든다.</p>
+</div>
+
+<div class="step">
+<h3>4</h3>
+<p>오븐에 구워 겉을 바삭하게 만든다.</p>
+</div>
+
+<div class="step">
+<h3>5</h3>
+<p>마지막으로 코코아 파우더를 묻혀 완성한다.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 팁 -->
+
+<section class="fade">
+
+<h2>맛있게 만드는 팁</h2>
+
+<div class="cards">
+
+<div class="card">
+<p>피스타치오 크림을 넉넉하게 넣으면 더욱 고소한 맛이 난다.</p>
+</div>
+
+<div class="card">
+<p>카다이프를 미리 살짝 구워 넣으면 바삭한 식감이 살아난다.</p>
+</div>
+
+<div class="card">
+<p>구운 뒤 살짝 식히면 쫀득한 식감이 더 살아난다.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- 갤러리 -->
+
+<section id="gallery" class="fade">
+
+<h2>두쫀쿠 갤러리</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1612197529331-8e76e07c1d9c">
+
+<img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52">
+
+<img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7">
+
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35">
+
+</div>
+
+</section>
+
+
+<!-- 리뷰 -->
+
+<section id="reviews" class="fade">
+
+<h2>리뷰</h2>
+
+<div class="cards">
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>쫀득한 식감이 정말 매력적이다. 피스타치오 맛이 고소해서 계속 먹게 된다.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>카다이프 식감이 신기하다. 일반 쿠키랑 완전히 다른 디저트 느낌이다.</p>
+</div>
+
+<div class="review">
+<div class="stars">★★★★☆</div>
+<p>겉은 부드럽고 안은 쫀득하다. 요즘 유행하는 이유를 알 것 같다.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Dubai Chewy Cookie | 두쫀쿠 디저트 웹사이트</p>
+
+</footer>
+
+
+<script>
+
+/* 부드러운 스크롤 */
+
+function scrollToSection(){
+document.getElementById("about").scrollIntoView({behavior:"smooth"});
+}
+
+/* 스크롤 애니메이션 */
+
+const faders=document.querySelectorAll(".fade");
+
+window.addEventListener("scroll",()=>{
+
+faders.forEach(el=>{
+
+const top=el.getBoundingClientRect().top;
+
+if(top<window.innerHeight-100){
+
+el.classList.add("show");
+
+}
+
+});
+
+});
+
+</script>
+
+
+</body>
+</html>
